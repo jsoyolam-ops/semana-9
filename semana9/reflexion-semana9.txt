@@ -1,0 +1,9 @@
+Las plataformas tecnológicas que usan las comunidades deben ser estables para que la información esté disponible cuando se necesita.
+Si un servidor falla con frecuencia, las personas pueden perder acceso a servicios importantes y a recursos de apoyo.
+La seguridad también es clave porque protege datos personales y evita accesos no autorizados.
+Un servidor bien administrado reduce errores, interrupciones y riesgos para los usuarios.
+Además, permite que la comunidad confíe en la plataforma y la use con tranquilidad.
+Cuando existe monitoreo, los problemas se detectan más rápido y se resuelven antes de afectar a más personas.
+Los logs ayudan a entender qué pasó y a mejorar el sistema con base en evidencia.
+La estabilidad y la seguridad fortalecen la continuidad del servicio.
+Por eso, mantener un servidor confiable es esencial para apoyar el trabajo y la comunicación de una comunidad.
